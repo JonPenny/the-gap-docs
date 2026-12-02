@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Gap — Foreground service demo</title>
+  <style>
+    body { margin: 0; background: #050505; color: #c8c8c8; font-family: system-ui, sans-serif; }
+    main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    h1 { font-weight: 400; color: #e8e8e8; font-size: 1.35rem; }
+    p { line-height: 1.5; }
+    a { color: #3cff6e; }
+    video { width: 100%; max-width: 360px; display: block; margin: 1.5rem 0; background: #111; border-radius: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Foreground service (specialUse) demo</h1>
+    <p>The Gap’s limit watcher runs as a foreground service while limits are on. This video shows: opening the app with limits active, the ongoing “Limits are on.” notification, then opening a limited app so the impulse-delay overlay appears.</p>
+    <video controls playsinline src="fgs-special-use-demo.mp4"></video>
+    <p><a href="fgs-special-use-demo.mp4">Direct MP4 link</a></p>
+  </main>
+</body>
+</html>
